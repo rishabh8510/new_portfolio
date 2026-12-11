@@ -1,0 +1,84 @@
+{
+  "workData": [
+    {
+      "image": "/images/work/sundarmehandi.jpg",
+      "title": "Sundar Mehandi Artist - Premium Bridal Mehndi & Studio Portfolio",
+      "client": "sundarmehandiartist.com",
+      "slug": "sundar-mehandi-artist",
+      "link": "https://www.sundarmehandiartist.com/",
+      "category": "website"
+    },
+    {
+      "image": "/images/work/truckingtechs.jpg",
+      "title": "TruckingTechs - Cross-Border Freight & Logistics Portal",
+      "client": "truckingtechs.com",
+      "slug": "truckingtechs-logistics",
+      "link": "https://www.truckingtechs.com/",
+      "category": "website"
+    },
+    {
+      "image": "/images/work/corkandfoil.jpg",
+      "title": "Cork & Foil - Wine Industry Shipping & Logistics Platform",
+      "client": "corkandfoil.com",
+      "slug": "cork-and-foil",
+      "link": "https://corkandfoil.com/",
+      "category": "crm"
+    },
+    {
+      "image": "/images/work/dfwcz.jpg",
+      "title": "DFWCZ - Safety First Construction Audit & Inspection Platform",
+      "client": "dfwcz.com",
+      "slug": "dfwcz-safety-platform",
+      "link": "https://dfwcz.com/",
+      "category": "crm"
+    },
+    {
+      "image": "/images/work/saketinfra.jpg",
+      "title": "Saket Infra - Real Estate & Infrastructure Development Portal",
+      "client": "saketinfra.in",
+      "slug": "saket-infra-projects",
+      "link": "https://www.saketinfra.in/",
+      "category": "website"
+    },
+    {
+      "image": "/images/work/triangleenergies.jpg",
+      "title": "Triangle Energies - Rooftop Solar & Clean Energy Solutions",
+      "client": "triangleenergies.com",
+      "slug": "triangle-energies",
+      "link": "https://www.triangleenergies.com/",
+      "category": "website"
+    },
+    {
+      "image": "/images/work/cybersandwich.jpg",
+      "title": "Cyber Sandwich - Enterprise Web & Mobile Solutions",
+      "client": "cybersandwich.com",
+      "slug": "cyber-sandwich",
+      "link": "https://www.cybersandwich.com/",
+      "category": "website"
+    },
+    {
+      "image": "/images/work/bluewebspark.jpg",
+      "title": "Bluewebspark Technologies - AI Software & Enterprise Applications",
+      "client": "bluewebspark.com",
+      "slug": "bluewebspark-technologies",
+      "link": "https://www.bluewebspark.com/",
+      "category": "website"
+    },
+    {
+      "image": "/images/work/hanifproperties.jpg",
+      "title": "Hanif Group - Commercial Property Solutions London",
+      "client": "hanifproperties.com",
+      "slug": "hanif-properties-london",
+      "link": "https://www.hanifproperties.com/",
+      "category": "website"
+    },
+    {
+      "image": "/images/work/777drive.jpg",
+      "title": "777 Drive - Luxury & Business Car Rental Fleet (UAE)",
+      "client": "777drive.ae",
+      "slug": "777drive-car-rental",
+      "link": "https://www.777drive.ae/",
+      "category": "website"
+    }
+  ]
+}

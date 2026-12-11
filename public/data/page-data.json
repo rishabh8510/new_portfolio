@@ -1,0 +1,153 @@
+{
+  "contactBar": {
+    "contactItems": [
+      {
+        "type": "email",
+        "label": "rishabhtekam8@gmail.com",
+        "icon": "/images/icon/mail-icon.svg",
+        "link": "mailto:rishabhtekam8@gmail.com"
+      },
+      {
+        "type": "phone",
+        "label": "+91 9111017074",
+        "icon": "/images/icon/call-icon.svg",
+        "link": "tel:+919111017074"
+      },
+      {
+        "type": "website",
+        "label": "Indore, India",
+        "icon": "/images/icon/web-icon.svg",
+        "link": "https://github.com/rishabh8510"
+      }
+    ],
+    "socialItems": [
+      {
+        "platform": "linkedin",
+        "icon": "/images/icon/linkedin-icon.svg",
+        "link": "https://www.linkedin.com/in/rishabh-tekam-b40653260/"
+      },
+      {
+        "platform": "github",
+        "icon": "/images/icon/github-icon.svg",
+        "link": "https://github.com/rishabh8510"
+      },
+      {
+        "platform": "email",
+        "icon": "/images/icon/mail-icon.svg",
+        "link": "mailto:rishabhtekam8@gmail.com"
+      }
+    ]
+  },
+  "educationData": {
+    "education": [
+      {
+        "title": "Master of Computer Applications (MCA) — 2022-2024",
+        "description": "SGSITS, Indore (CGPA: 7.2). Specialized in Advanced Web Technologies, Software Engineering, and Data Structures."
+      },
+      {
+        "title": "Bachelor of Computer Applications (BCA) — 2019-2022",
+        "description": "Balkavi Bairagee Mahavidhyalaya (77.7%). Built strong core in Computer Science, Database Management, and Object-Oriented Programming."
+      }
+    ],
+    "skills": [
+      {
+        "name": "React.js",
+        "icon": "/images/home/education-skill/react-icon.svg",
+        "rating": 5
+      },
+      {
+        "name": "Next.js",
+        "icon": "/images/home/education-skill/nextjs-icon.svg",
+        "rating": 5
+      },
+      {
+        "name": "TypeScript",
+        "icon": "/images/home/education-skill/typescript-icon.svg",
+        "rating": 5
+      },
+      {
+        "name": "JavaScript (ES6+)",
+        "icon": "/images/home/education-skill/javascript-icon.svg",
+        "rating": 5
+      },
+      {
+        "name": "Redux Toolkit",
+        "icon": "/images/home/education-skill/redux-icon.svg",
+        "rating": 5
+      },
+      {
+        "name": "TanStack Query",
+        "icon": "/images/home/education-skill/tanstack-icon.svg",
+        "rating": 5
+      },
+      {
+        "name": "Tailwind CSS",
+        "icon": "/images/home/education-skill/tailwind-icon.svg",
+        "rating": 5
+      },
+      {
+        "name": "HTML5",
+        "icon": "/images/home/education-skill/html5-icon.svg",
+        "rating": 5
+      },
+      {
+        "name": "CSS3",
+        "icon": "/images/home/education-skill/css3-icon.svg",
+        "rating": 5
+      },
+      {
+        "name": "RESTful APIs",
+        "icon": "/images/home/education-skill/api-icon.svg",
+        "rating": 5
+      },
+      {
+        "name": "AG-Grid Enterprise",
+        "icon": "/images/home/education-skill/aggrid-icon.svg",
+        "rating": 5
+      },
+      {
+        "name": "Git & GitHub",
+        "icon": "/images/home/education-skill/git-icon.svg",
+        "rating": 5
+      },
+      {
+        "name": "Material UI (MUI)",
+        "icon": "/images/home/education-skill/mui-icon.svg",
+        "rating": 4
+      },
+      {
+        "name": "Vite",
+        "icon": "/images/home/education-skill/vite-icon.svg",
+        "rating": 4
+      }
+    ]
+  },
+  "contactLinks": {
+    "socialLinks": [
+      {
+        "title": "LinkedIn",
+        "href": "https://www.linkedin.com/in/rishabh-tekam-b40653260/"
+      },
+      {
+        "title": "GitHub",
+        "href": "https://github.com/rishabh8510"
+      },
+      {
+        "title": "Email Me",
+        "href": "mailto:rishabhtekam8@gmail.com"
+      }
+    ],
+    "contactInfo": [
+      {
+        "type": "email",
+        "label": "rishabhtekam8@gmail.com",
+        "link": "mailto:rishabhtekam8@gmail.com"
+      },
+      {
+        "type": "phone",
+        "label": "+91 9111017074",
+        "link": "tel:+919111017074"
+      }
+    ]
+  }
+}
